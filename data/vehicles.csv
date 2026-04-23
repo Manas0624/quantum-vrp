@@ -1,0 +1,4 @@
+vehicle_id,capacity,cost_per_km,max_duration,type
+1,40,2.5,480,small
+2,50,3.0,480,medium
+3,60,4.0,600,large
